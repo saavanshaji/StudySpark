@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101828;
+  color: white;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.topbar {
+  padding: 18px 24px;
+  background: #172033;
+  border-bottom: 1px solid #2d3a52;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 62px;
+  height: 62px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 72% 18%, #ffffff 0 4px, transparent 5px),
+    linear-gradient(135deg, #5eead4, #93c5fd 55%, #fef08a);
+  color: #06201d;
+  display: grid;
+  place-items: center;
+  position: relative;
+  font-weight: 900;
+  overflow: hidden;
+}
+
+.logo-ring {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  border: 3px solid rgba(6, 32, 29, 0.42);
+  border-radius: 50%;
+}
+
+.logo-core {
+  position: relative;
+  z-index: 2;
+  font-size: 32px;
+}
+
+.spark {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: white;
+  clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
+}
+
+.spark-one {
+  top: 5px;
+  right: 8px;
+}
+
+.spark-two {
+  width: 9px;
+  height: 9px;
+  bottom: 9px;
+  left: 8px;
+}
+
+.spark-three {
+  width: 7px;
+  height: 7px;
+  bottom: 14px;
+  right: 13px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.brand p {
+  margin: 3px 0 0;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.page {
+  min-height: calc(100vh - 148px);
+  display: grid;
+  place-items: start center;
+  padding: 36px 24px;
+}
+
+.hero {
+  width: min(920px, 100%);
+  text-align: center;
+}
+
+.tag {
+  color: #5eead4;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.hero h2 {
+  margin: 0;
+  font-size: clamp(34px, 6vw, 62px);
+}
+
+.creator-message,
+.daily-notice,
+.setup-card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 22px;
+  margin-top: 22px;
+}
+
+.creator-message {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.daily-notice,
+.setup-card {
+  text-align: left;
+}
+
+.setup-card {
+  display: grid;
+  gap: 12px;
+}
+
+.daily-notice p {
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+label {
+  font-weight: 700;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input,
+select {
+  background: white;
+  color: #111827;
+}
+
+button {
+  background: #5eead4;
+  color: #06201d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #99f6e4;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.option-button {
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+}
+
+.option-button:hover {
+  background: #475569;
+}
+
+.option-button.correct {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.option-button.wrong {
+  background: #ef4444;
+  color: white;
+}
+
+
+.activity-page {
+  min-height: calc(100vh - 148px);
+  padding: 46px 24px;
+  display: grid;
+  place-items: start center;
+}
+
+.activity-full {
+  width: min(920px, 100%);
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 26px;
+}
+
+.back-button {
+  width: auto;
+  padding: 10px 16px;
+  margin-bottom: 18px;
+  background: #334155;
+  color: white;
+}
+
+.activity-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.activity-full h2 {
+  font-size: 22px;
+  margin-top: 26px;
+}
+
+.activity-full p {
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.feedback {
+  min-height: 28px;
+  color: #fde68a !important;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 18px 24px;
+  text-align: center;
+  background: #172033;
+  border-top: 1px solid #2d3a52;
+}
+
+.footer p {
+  margin: 0;
+  color: #d1d5db;
+}
+
+@media (max-width: 700px) {
+  .choice-grid,
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+}

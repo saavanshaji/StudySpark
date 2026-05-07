@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpark</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-label="StudySpark logo">
+        <span class="logo-ring"></span>
+        <span class="logo-core">S</span>
+        <span class="spark spark-one"></span>
+        <span class="spark spark-two"></span>
+        <span class="spark spark-three"></span>
+      </div>
+      <div>
+        <h1>StudySpark</h1>
+        <p>Published by Saavan</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="homeScreen" class="page">
+    <section class="hero">
+      <p class="tag">Study + Entertainment</p>
+      <h2>Daily quizzes and study games for curious students.</h2>
+
+      <p class="creator-message">
+        Hello Friends! I'm a 12-year-old programmer. I made this website using 40 languages and file types.
+        I hope you would like it :3 !!
+      </p>
+
+      <section class="daily-notice">
+        <h3 id="dailyNoticeTitle">Welcome to StudySpark</h3>
+        <p id="dailyNoticeText">Choose today's quiz or study game to begin.</p>
+
+        <div class="choice-grid">
+          <button id="todayQuizBtn">Start Today's Quiz</button>
+          <button id="todayGameBtn">Play Today's Study Game</button>
+          <button id="continueSetBtn">Continue Last Set</button>
+          <button id="chooseSetBtn">Choose Another Set</button>
+        </div>
+      </section>
+
+      <section class="setup-card">
+        <label for="ageInput">Enter your age:</label>
+        <input id="ageInput" type="number" min="5" max="120" placeholder="Example: 12">
+
+        <label for="subjectSelect">Choose subject:</label>
+        <select id="subjectSelect">
+          <option value="world">World Quiz</option>
+          <option value="math">Math</option>
+          <option value="science">Science</option>
+          <option value="english">English</option>
+          <option value="history">History</option>
+          <option value="brain">Brain Games</option>
+          <option value="mixed">Mixed</option>
+        </select>
+
+        <label for="setInput">Question set number:</label>
+        <input id="setInput" type="number" min="1" max="30000" value="1">
+
+        <div class="choice-grid">
+          <button id="startQuizBtn">Start a Quiz</button>
+          <button id="startGameBtn">Play Study Game With Me</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <main id="activityScreen" class="activity-page hidden">
+    <section class="activity-full">
+      <button id="backHomeBtn" class="back-button">Back</button>
+
+      <div class="activity-top">
+        <p id="modeInfo">Daily Quiz: 1 of 20</p>
+        <p id="scoreInfo">Score: 0 / 0</p>
+      </div>
+
+      <h2 id="questionTitle">Question will appear here</h2>
+      <p id="gameInstruction">Type your answer and submit.</p>
+
+     <div id="optionGrid" class="option-grid"></div>
+
+
+      <div class="action-grid">
+        <button id="nextBtn">Next</button>
+        <button id="nextSetBtn">Next Set</button>
+      </div>
+
+      <p id="feedbackText" class="feedback"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>StudySpark © 2026 Saavan. Made with 40 languages and file types.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

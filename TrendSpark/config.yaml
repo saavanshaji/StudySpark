@@ -1,0 +1,13 @@
+name: StudySpark
+publisher: Saavan
+type: daily-study-quiz-and-game-platform
+age_range: 5+
+version: 2.3.0
+made_with_count: 40
+quiz_sets: 30000
+questions_per_quiz: 20
+daily_games: true
+daily_notice: true
+start_popup: true
+login: false
+status: development

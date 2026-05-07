@@ -1,0 +1,16 @@
+{
+  "site": "StudySpark",
+  "publisher": "Saavan",
+  "creator_message": "Hello Friends! I'm a 12-year-old programmer. I made this website using 40 languages and file types. I hope you would like it :3 !!",
+  "type": "daily study quiz and game platform",
+  "age_range": "5+",
+  "version": "2.3.0",
+  "made_with_count": 40,
+  "quiz_sets": 30000,
+  "questions_per_quiz": 10
+  "daily_games": true,
+  "daily_notice": true,
+  "start_popup": true,
+  "login": false,
+  "ai_languages": ["Clojure", "C", "C++", "C#"]
+}

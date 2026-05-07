@@ -1,0 +1,12 @@
+$primary: #5eead4;
+$surface: #1f2937;
+
+.study-card {
+  background: $surface;
+  border-radius: 8px;
+  color: white;
+
+  button {
+    background: $primary;
+  }
+}
